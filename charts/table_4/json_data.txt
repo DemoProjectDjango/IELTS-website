@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The table below shows the number of tourist arrivals in five major cities from 2010 to 2018. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "table",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/table/table_4.png"
+}

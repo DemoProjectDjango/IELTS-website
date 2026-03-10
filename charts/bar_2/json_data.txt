@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The chart below shows the percentage of people using different modes of transport for commuting in a European city between 2015 and 2019. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "bar_chart",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/bar/bar_2.png"
+}

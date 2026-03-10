@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The chart below compares the average number of hours people spent on various daily activities in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "bar_chart",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/bar/bar_4.png"
+}

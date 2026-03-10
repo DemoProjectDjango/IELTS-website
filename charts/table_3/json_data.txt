@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The table below shows the percentage of internet users across five age groups over a 20-year period. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "table",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/table/table_3.png"
+}

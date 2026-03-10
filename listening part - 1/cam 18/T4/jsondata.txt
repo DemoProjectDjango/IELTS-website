@@ -1,0 +1,90 @@
+{
+  "part": 1,
+  "sectionTitle": "Job Vacancy Discussion",
+  "questionType": "Form Completion",
+  "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+  "questions": [
+    {
+      "number": 1,
+      "label": "Previous Work Experience",
+      "prompt": "Julie has previous experience as a ____.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 2,
+      "label": "Job Location",
+      "prompt": "The job is located in ____ at the medical centre.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 3,
+      "label": "Job Address",
+      "prompt": "The job is located on ____ Road, near the station.",
+      "type": "form",
+      "answerLengthLimit": "NO MORE THAN TWO WORDS"
+    },
+    {
+      "number": 4,
+      "label": "Duties Involved",
+      "prompt": "Julie would be responsible for making ____ for patients.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 5,
+      "label": "Database Responsibility",
+      "prompt": "Julie would also need to keep the centre’s ____ up-to-date.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 6,
+      "label": "Job Requirements",
+      "prompt": "Julie’s previous work at the ____ centre was mentioned as relevant.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 7,
+      "label": "Work Environment",
+      "prompt": "The work environment is described as ____ and fast-paced.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 8,
+      "label": "Contract Duration",
+      "prompt": "The job is temporary and would last until the end of ____.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 9,
+      "label": "Work Hours",
+      "prompt": "Julie would need to start work at a quarter to ____ in the morning.",
+      "type": "form",
+      "answerLengthLimit": "A NUMBER"
+    },
+    {
+      "number": 10,
+      "label": "Parking Availability",
+      "prompt": "There is parking available for ____ at the centre.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    }
+  ],
+  "answers": {
+    "1": "receptionist",
+    "2": "Fordham",
+    "3": "Chastons",
+    "4": "appointments",
+    "5": "database",
+    "6": "sports",
+    "7": "high-pressure",
+    "8": "September",
+    "9": "eight",
+    "10": "staff"
+  }
+}

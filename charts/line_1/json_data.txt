@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The line graph below shows the unemployment rate in two countries between 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "line_chart",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/line/line_1.png"
+}

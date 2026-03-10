@@ -1,0 +1,7 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The maps below show an island, before and after the construction of some tourist facilities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "map",
+  "graph_image_url": "https://yourdomain.com/images/ielts_island_tourism_development_map.png",
+  "download_image": "https://chat.mcqstudy.com/charts/map/map_3.png"
+}

@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The table below shows the average daily water usage per person in five countries from 2000 to 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "table",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/table/table_2.png"
+}

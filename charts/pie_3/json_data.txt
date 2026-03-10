@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The pie chart below shows how people spend their time on smartphone activities. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "pie_chart",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/pie/pie_3.png"
+}

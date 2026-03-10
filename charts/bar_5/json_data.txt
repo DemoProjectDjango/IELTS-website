@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The chart below shows the average monthly spending on basic necessities by urban and rural residents in a country. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "bar_chart",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/bar/bar_5.png"
+}

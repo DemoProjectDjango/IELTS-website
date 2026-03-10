@@ -1,0 +1,90 @@
+{
+  "part": 1,
+  "sectionTitle": "Supermarket Work Instructions",
+  "questionType": "Form Completion",
+  "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+  "questions": [
+    {
+      "number": 1,
+      "label": "Locker in Staffroom",
+      "prompt": "Charlotte is to put her coat and rucksack in a ____ locker in the staffroom.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 2,
+      "label": "Passport Requirement for HR",
+      "prompt": "Charlotte was told to bring her ____ with her to HR.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 3,
+      "label": "Location of HR Office",
+      "prompt": "The HR office is located on the ____ floor of the building.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 4,
+      "label": "Meeting Location with Kaeden",
+      "prompt": "Charlotte is to meet Kaeden in the ____ section of the store.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 5,
+      "label": "Kaeden’s Phone Number",
+      "prompt": "Kaeden’s phone number is ____.",
+      "type": "form",
+      "answerLengthLimit": "A NUMBER"
+    },
+    {
+      "number": 6,
+      "label": "Price Label for Bread and Cakes",
+      "prompt": "Charlotte should replace the price label with a ____ label on the bread and cakes.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 7,
+      "label": "Sushi Counter Task",
+      "prompt": "Charlotte is to bring more ____ from the storeroom for the sushi counter.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 8,
+      "label": "Meat and Fish Counter Task",
+      "prompt": "Charlotte is required to wipe the ____ at the meat and fish counter.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 9,
+      "label": "Cold-room Gloves",
+      "prompt": "Charlotte should wear ____ gloves when handling items from the cold-room.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 10,
+      "label": "Staffroom Key",
+      "prompt": "Charlotte is given a ____ to access her locker in the staffroom.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    }
+  ],
+  "answers": {
+    "1": "free",
+    "2": "passport",
+    "3": "third",
+    "4": "bakery",
+    "5": "0412",
+    "6": "yellow",
+    "7": "boxes",
+    "8": "scales",
+    "9": "thermal",
+    "10": "key"
+  }
+}

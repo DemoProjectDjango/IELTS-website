@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The map below shows a beachfront area in Australia in 1950 and today. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "map",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/map/map_2.png"
+}

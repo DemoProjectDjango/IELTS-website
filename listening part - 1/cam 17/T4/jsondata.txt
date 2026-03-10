@@ -1,0 +1,90 @@
+{
+  "part": 1,
+  "sectionTitle": "Cleaning Service for Apartment",
+  "questionType": "Form Completion",
+  "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+  "questions": [
+    {
+      "number": 1,
+      "label": "Floor Cleaning",
+      "prompt": "The client wants the floor to be cleaned in every ____.",
+      "type": "form",
+      "answerLengthLimit": "NO MORE THAN TWO WORDS"
+    },
+    {
+      "number": 2,
+      "label": "Fridge Cleaning",
+      "prompt": "The client requested to have the ____ cleaned regularly.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 3,
+      "label": "Ironing Service",
+      "prompt": "The client wants their ____ ironed for work.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 4,
+      "label": "Window Cleaning",
+      "prompt": "The client wants the inside of the ____ cleaned monthly.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 5,
+      "label": "Balcony Cleaning",
+      "prompt": "The client wants the ____ washed monthly.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 6,
+      "label": "Plumbing and Electrician Services",
+      "prompt": "The client is interested in contacting a reliable ____ for plumbing and electrical needs.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 7,
+      "label": "Vacuum Cleaning System",
+      "prompt": "The client is aware of the special ____ cleaning system for improving indoor air quality.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 8,
+      "label": "Security Check",
+      "prompt": "The cleaning staff undergo a ____ check before being hired.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 9,
+      "label": "Training Duration",
+      "prompt": "The cleaning staff training lasts for ____ weeks.",
+      "type": "form",
+      "answerLengthLimit": "A NUMBER"
+    },
+    {
+      "number": 10,
+      "label": "Review Process",
+      "prompt": "Clients are asked to complete a ____ after every cleaning visit.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    }
+  ],
+  "answers": {
+    "1": "room",
+    "2": "fridge",
+    "3": "shirts",
+    "4": "windows",
+    "5": "balcony",
+    "6": "plumber",
+    "7": "vacuum",
+    "8": "security",
+    "9": "two",
+    "10": "review"
+  }
+}

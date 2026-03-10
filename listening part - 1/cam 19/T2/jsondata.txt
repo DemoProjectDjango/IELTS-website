@@ -1,0 +1,90 @@
+{
+  "part": 1,
+  "sectionTitle": "Guitar Group Information",
+  "questionType": "Form Completion",
+  "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+  "questions": [
+    {
+      "number": 1,
+      "label": "Guitar Group Coordinator",
+      "prompt": "The coordinator of the guitar group is called ____ Mathieson.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 2,
+      "label": "Group Level",
+      "prompt": "The class is for ____ players.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 3,
+      "label": "Meeting Location",
+      "prompt": "The guitar group now meets at a room in the ____ college.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 4,
+      "label": "College Address",
+      "prompt": "The college is located on ____ Street, near the roundabout.",
+      "type": "form",
+      "answerLengthLimit": "NO MORE THAN TWO WORDS"
+    },
+    {
+      "number": 5,
+      "label": "Lesson Time",
+      "prompt": "The class meets on Thursdays at ____ a.m.",
+      "type": "form",
+      "answerLengthLimit": "A NUMBER"
+    },
+    {
+      "number": 6,
+      "label": "Guitar Purchase Website",
+      "prompt": "Julie can buy a guitar from the website called ‘The ____ instrument.’",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 7,
+      "label": "Lesson Start",
+      "prompt": "The lesson starts with Gary getting everyone to tune their ____.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 8,
+      "label": "Strumming Technique",
+      "prompt": "Gary has the group practice ____ without using plectrums.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 9,
+      "label": "Song Practice",
+      "prompt": "Gary plays a ____ of the song before the group practices it.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 10,
+      "label": "Finger Picking",
+      "prompt": "During the last part of the lesson, the group practices ____ picking.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    }
+  ],
+  "answers": {
+    "1": "Gary",
+    "2": "beginners",
+    "3": "college",
+    "4": "New",
+    "5": "11",
+    "6": "perfect",
+    "7": "guitars",
+    "8": "strumming",
+    "9": "recording",
+    "10": "finger"
+  }
+}

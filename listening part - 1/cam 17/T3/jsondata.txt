@@ -1,0 +1,90 @@
+{
+  "part": 1,
+  "sectionTitle": "Surfing Holiday in Ireland",
+  "questionType": "Form Completion",
+  "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+  "questions": [
+    {
+      "number": 1,
+      "label": "Family Surfing Activity",
+      "prompt": "Surfing is a holiday that the whole ____ can enjoy together.",
+      "type": "form",
+      "answerLengthLimit": "NO MORE THAN TWO WORDS"
+    },
+    {
+      "number": 2,
+      "label": "Physical Demands of Surfing",
+      "prompt": "It’s physically demanding, so you need to be quite ____. ",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 3,
+      "label": "Accommodation in Lahinch",
+      "prompt": "There are some very nice ____ in Lahinch.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 4,
+      "label": "Surf School at Carrowniskey",
+      "prompt": "There is a surf school at ____ beach.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 5,
+      "label": "Surf Camp Duration",
+      "prompt": "The surf camp lasts for ____ hours every day for a week.",
+      "type": "form",
+      "answerLengthLimit": "A NUMBER"
+    },
+    {
+      "number": 6,
+      "label": "Kayaking in the Bay",
+      "prompt": "While the kids surfed, they rented kayaks to explore the ____. ",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 7,
+      "label": "Best Surfing Month",
+      "prompt": "September is the best month because the water is ____. ",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 8,
+      "label": "Average Temperature in Ireland",
+      "prompt": "The average temperature in Ireland during the summer is ____ degrees.",
+      "type": "form",
+      "answerLengthLimit": "A NUMBER"
+    },
+    {
+      "number": 9,
+      "label": "Surfing Equipment Hire",
+      "prompt": "The daily rate for wetsuit and board hire is about ____ euros.",
+      "type": "form",
+      "answerLengthLimit": "A NUMBER"
+    },
+    {
+      "number": 10,
+      "label": "Wetsuit and Boots",
+      "prompt": "Make sure to also get boots to keep your feet ____. ",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    }
+  ],
+  "answers": {
+    "1": "family",
+    "2": "fit",
+    "3": "hotels",
+    "4": "Carrowniskey",
+    "5": "three",
+    "6": "bay",
+    "7": "warmer",
+    "8": "19",
+    "9": "30",
+    "10": "warm"
+  }
+}

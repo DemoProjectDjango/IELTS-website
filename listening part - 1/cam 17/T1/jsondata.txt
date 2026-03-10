@@ -1,0 +1,90 @@
+{
+  "part": 1,
+  "sectionTitle": "Conservation Group Activity",
+  "questionType": "Form Completion",
+  "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+  "questions": [
+    {
+      "number": 1,
+      "label": "Regular Activity",
+      "prompt": "We spend a couple of hours a month to keep the beach free of ____. ",
+      "type": "form",
+      "answerLengthLimit": "NO MORE THAN TWO WORDS"
+    },
+    {
+      "number": 2,
+      "label": "Dog Policy",
+      "prompt": "Dogs are banned from the beach but allowed along the ____. ",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 3,
+      "label": "Future Habitat Project",
+      "prompt": "The next project is encouraging ____ for biodiversity.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 4,
+      "label": "Species Identification",
+      "prompt": "The project involves identifying butterfly ____. ",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 5,
+      "label": "Wall Replacement",
+      "prompt": "The damaged wall is on the ____ side of the reserve.",
+      "type": "form",
+      "answerLengthLimit": "NO MORE THAN TWO WORDS"
+    },
+    {
+      "number": 6,
+      "label": "Guided Walk",
+      "prompt": "The next guided walk will be to ____ Island.",
+      "type": "form",
+      "answerLengthLimit": "NO MORE THAN TWO WORDS"
+    },
+    {
+      "number": 7,
+      "label": "Required Footwear",
+      "prompt": "Ensure your boots are ____ for the walk.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 8,
+      "label": "Woodwork Session",
+      "prompt": "Is the woodwork session suitable for ____?",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 9,
+      "label": "First Project",
+      "prompt": "Participants will start by making wooden ____. ",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 10,
+      "label": "Cost of the Session",
+      "prompt": "The charge for the session is £____ including lunch.",
+      "type": "form",
+      "answerLengthLimit": "A NUMBER"
+    }
+  ],
+  "answers": {
+    "1": "litter",
+    "2": "cliffs",
+    "3": "insects",
+    "4": "species",
+    "5": "southern",
+    "6": "Ruston",
+    "7": "waterproof",
+    "8": "beginners",
+    "9": "spoons",
+    "10": "35"
+  }
+}

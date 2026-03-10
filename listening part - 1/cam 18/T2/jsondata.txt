@@ -1,0 +1,90 @@
+{
+  "part": 1,
+  "sectionTitle": "Restaurant Job Vacancy",
+  "questionType": "Form Completion",
+  "instructions": "Complete the form below.\nWrite NO MORE THAN TWO WORDS AND/OR A NUMBER for each answer.",
+  "questions": [
+    {
+      "number": 1,
+      "label": "Training for Temporary Staff",
+      "prompt": "Milo’s Restaurants provide training for ____ staff.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 2,
+      "label": "Employee Uniforms",
+      "prompt": "For the job, employees wear a white ____ and black trousers.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 3,
+      "label": "Transport to Work",
+      "prompt": "If staff finish late, the company pays for a ____ home.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 4,
+      "label": "Service Standards",
+      "prompt": "At the previous job, the applicant had to maintain a high level of ____.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 5,
+      "label": "Required Qualifications",
+      "prompt": "The applicant must have a certificate in ____ to qualify for the job.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 6,
+      "label": "Job Location",
+      "prompt": "The first vacancy is located on ____ Street.",
+      "type": "form",
+      "answerLengthLimit": "NO MORE THAN TWO WORDS"
+    },
+    {
+      "number": 7,
+      "label": "Job Responsibilities",
+      "prompt": "A key responsibility for the breakfast supervisor is checking the ____ of food portions.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 8,
+      "label": "Starting Salary",
+      "prompt": "The starting salary for the breakfast supervisor position is £____ per hour.",
+      "type": "form",
+      "answerLengthLimit": "A NUMBER"
+    },
+    {
+      "number": 9,
+      "label": "Junior Chef Role",
+      "prompt": "The junior chef position involves supporting the ____ chef.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    },
+    {
+      "number": 10,
+      "label": "Job Hours",
+      "prompt": "The junior chef position involves a lot of ____ and weekend work.",
+      "type": "form",
+      "answerLengthLimit": "ONE WORD ONLY"
+    }
+  ],
+  "answers": {
+    "1": "temporary",
+    "2": "T-shirt",
+    "3": "taxi",
+    "4": "service",
+    "5": "English",
+    "6": "Wivenhoe",
+    "7": "correctness",
+    "8": "9.75",
+    "9": "sous",
+    "10": "evening"
+  }
+}

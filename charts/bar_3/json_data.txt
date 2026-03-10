@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The chart below shows the percentage of energy consumed from different sources in a country between 2010 and 2018. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "bar_chart",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/bar/bar_3.png"
+}

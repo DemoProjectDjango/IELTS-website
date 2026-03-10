@@ -1,0 +1,6 @@
+{
+  "task_type": "IELTS Writing Task 1",
+  "question": "The chart below shows the percentage of households in different income groups that had access to the internet in a European country between 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.",
+  "graph_type": "bar_chart",
+  "graph_image_url": "https://chat.mcqstudy.com/charts/bar/bar_1.png"
+}
